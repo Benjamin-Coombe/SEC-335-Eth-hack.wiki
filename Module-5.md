@@ -1,4 +1,4 @@
-#Journal
+# Journal
 ### Notes on using CEWL
 The only note that I have for CEWL is that I feel that I grabs many unrelated words from the specified website, many of the words that were added to the created wordlist were adjectives, or other words that would not be in passwords such as "and, or, etc" 
 ### Notes on using rsmanglier with parameters
